@@ -18,6 +18,6 @@ collection: portfolio
 本文建立的递进式热湿传递模型融合了物性变化、全域干燥约束及实际收缩效应，在保证物理一致性的同时具有良好的数值稳定性。参数扰动分析表明，水分扩散、收缩程度和环境条件是影响干燥过程的主要因素。该模型可为多孔材料干燥过程预测、工艺优化及参数调控提供理论依据。
 
 **关键词**：热湿耦合模型；有限体积法；Kirchhoff变换；Radau IIA方法
-[论文全文](https://yijinfengren-create.github.io/files/cumcm_2025_sic_thickness_model.pdf)
+[论文全文](https://yijinfengren-create.github.io/files/cumcm_2026.pdf)
 
 
