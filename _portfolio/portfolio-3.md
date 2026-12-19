@@ -1,6 +1,6 @@
 ---
 title: "圆柱形药材热风干燥过程的热湿耦合与几何收缩模型"
-excerpt: "2026年全国大学生数学建模竞赛福建赛区本科组一等奖<br/><img src='/images/2025国赛.png'>"
+excerpt: "2026年全国大学生数学建模竞赛福建赛区本科组一等奖<br/><img src='/images/2026国赛.png'>"
 collection: portfolio
 ---
 
